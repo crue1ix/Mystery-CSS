@@ -1,0 +1,137 @@
+/*Basic styling*/
+
+h1 {
+    font-family: 'Creepster', cursive; /* Apply the spooky font */
+    font-size: 3em;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6), 0 0 25px rgba(255, 0, 0, 0.6), 0 0 50px rgba(255, 165, 0, 0.6);
+    animation: spookyColorChange 3s infinite alternate; /* Apply the color animation */
+    text-align: center;
+}
+
+/* Keyframes for color change */
+@keyframes spookyColorChange {
+    0% {
+        color: #ff6600; /* orange */
+    }
+    50% {
+        color: #ff9933; /* lighter orange */
+    }
+    100% {
+        color: #cc3300; /* dark orange */
+    }
+}
+
+    h2 {
+        font-family: 'Rock Salt', cursive; /* Optional: If using the font */
+        font-size: 2.5em;
+        padding: 10px;
+        text-align: center;
+        outline: 3px solid #ff6600; /* Orange outline around the text */
+        outline-offset: 5px; /* Space between text and outline */
+    }
+
+h2.about {
+  color: #000000;
+  font-size: 2em;
+  margin: 15px 0;
+  text-align: center;
+  -webkit-text-stroke-width: 1px;
+  -webkit-text-stroke-color: #ffffff;
+}
+p.intro {
+  color: #ffffff;
+  font-family: 'Times New Roman', serif; 
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin: 15px 0;
+  text-align: center;
+}
+body {
+  background-image: url('halloweenBG2.jpg');
+  background-size: cover;
+  background-position: top; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents tiling */
+}
+
+
+/*Spider trigger*/
+.trigger {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 10;
+}
+
+.spider {
+  position: fixed;
+  right: -150px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 100px;
+  transition: right 0.3s ease;
+  pointer-events: none;
+}
+
+.trigger:hover ~ .spider {
+  right: 20px;
+}
+
+section {
+  text-align: center;
+}
+
+
+/*hover triggers*/
+img.NImage:hover{
+  animation: shakeOnly 0.5s;
+  animation-iteration-count: infinite;
+}
+
+img.JumpOut:hover{
+  animation: shake 0.5s;
+  animation-iteration-count: infinite;
+}
+
+
+/*Shake animations*/
+@keyframes shake {
+  0% { transform: scale(3.5) translate(1px, 1px) rotate(0deg); }
+  10% { transform: scale(3.5) translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: scale(3.5) translate(-3px, 0px) rotate(1deg); }
+  30% { transform: scale(3.5) translate(3px, 2px) rotate(0deg); }
+  40% { transform: scale(3.5) translate(1px, -1px) rotate(1deg); }
+  50% { transform: scale(3.5) translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: scale(3.5) translate(-3px, 1px) rotate(0deg); }
+  70% { transform: scale(3.5) translate(3px, 1px) rotate(-1deg); }
+  80% { transform: scale(3.5) translate(-1px, -1px) rotate(1deg); }
+  90% { transform: scale(3.5) translate(1px, 2px) rotate(0deg); }
+  100% { transform: scale(3.5) translate(1px, -2px) rotate(-1deg); }
+}
+
+@keyframes shakeOnly {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+/*Image styling*/
+section img {
+  display: inline-block;
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  margin: 0 10px;
+  border: 5px solid #888888;
+  border-radius: 15px;
+}
